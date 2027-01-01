@@ -1,3 +1,11 @@
+## 4.0.1 (versionCode 64)
+
+- 设置换 Nature 风 UI（深底活力绿 + 圆角卡片/胶囊按钮），CaremeOS → Star OS，版本 StarOS 4.0.0
+- 桌面回退老版 14.6.00（vc946000）
+- 下载链路改走自建源站网关，GitHub 兜底
+- 激活索引/公告/远程激活指令/收件箱迁到 Debian 源站本地；星云后台接服务器 API
+- 官网重构
+
 ## 3.2.4 (versionCode 58) · SystemUI 换 Z12 SystemUI Ver3.7
 
 **SystemUI 升级到 1.7.50(J157)**,取自 Z12 桌面一包通 v4.3fix 里的

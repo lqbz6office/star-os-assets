@@ -1,3 +1,7 @@
+## 4.0.4 (versionCode 67)
+
+- 远程激活改为打开 StarOS 应用即自动轮询：新增 Application 入口 StarApp，进程存活期间每 20 秒拉一次指令，收到 cmd=activate 直接写入授权生效，不用停在「小优化」页、不弹窗
+
 ## 4.0.3 (versionCode 66)
 
 - 远程授权去掉确认弹窗：设备拉取到 cmd=activate 直接写入本地授权并生效（不再需要点「同意开通」）
